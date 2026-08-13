@@ -1,0 +1,8 @@
+// Tells Gradle where to find the ForgeGradle plugin used in build.gradle
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'itemmagnet'
